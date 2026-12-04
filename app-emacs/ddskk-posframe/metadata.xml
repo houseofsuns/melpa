@@ -5,5 +5,5 @@
 		<email>gentoo@houseofsuns.org</email>
 		<name>Markus Walter</name>
 	</maintainer>
-	<longdescription>Show Henkan tooltip for ddskk via posframe</longdescription>
+	<longdescription>Show DDSKK conversion candidates</longdescription>
 </pkgmetadata>

@@ -5,5 +5,5 @@
 		<email>gentoo@houseofsuns.org</email>
 		<name>Markus Walter</name>
 	</maintainer>
-	<longdescription>Add memo to directory and show it in dired</longdescription>
+	<longdescription>Show directory descriptions in Dired</longdescription>
 </pkgmetadata>

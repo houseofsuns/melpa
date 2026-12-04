@@ -5,5 +5,5 @@
 		<email>gentoo@houseofsuns.org</email>
 		<name>Markus Walter</name>
 	</maintainer>
-	<longdescription>Insert Elisp result as comment in scratch buffer</longdescription>
+	<longdescription>Comment on Elisp results</longdescription>
 </pkgmetadata>

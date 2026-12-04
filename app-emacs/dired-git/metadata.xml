@@ -5,5 +5,5 @@
 		<email>gentoo@houseofsuns.org</email>
 		<name>Markus Walter</name>
 	</maintainer>
-	<longdescription>Git integration for dired</longdescription>
+	<longdescription>Git integration for Dired</longdescription>
 </pkgmetadata>

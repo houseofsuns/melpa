@@ -5,5 +5,5 @@
 		<email>gentoo@houseofsuns.org</email>
 		<name>Markus Walter</name>
 	</maintainer>
-	<longdescription>Configuration manager for leaf based init.el</longdescription>
+	<longdescription>Edit leaf blocks in your init file</longdescription>
 </pkgmetadata>
