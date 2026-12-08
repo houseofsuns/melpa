@@ -5,5 +5,5 @@
 		<email>gentoo@houseofsuns.org</email>
 		<name>Markus Walter</name>
 	</maintainer>
-	<longdescription>Automatically Compile Elisp files (auto-compile alternative)</longdescription>
+	<longdescription>Auto-compile Elisp files</longdescription>
 </pkgmetadata>

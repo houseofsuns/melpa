@@ -10,7 +10,7 @@ DIGEST_SOURCES="yes"
 
 inherit g-sorcery gs-elpa
 
-DESCRIPTION="Automatically Compile Elisp files (auto-compile alternative)"
+DESCRIPTION="Auto-compile Elisp files"
 
 HOMEPAGE="https://github.com/jamescherti/compile-angel.el"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
