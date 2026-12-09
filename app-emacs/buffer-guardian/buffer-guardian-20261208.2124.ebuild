@@ -12,7 +12,7 @@ inherit g-sorcery gs-elpa
 
 DESCRIPTION="Automatically Save Buffers Without Manual Intervention"
 
-HOMEPAGE="https://github.com/jamescherti/jc-dev"
+HOMEPAGE="https://github.com/jamescherti/jc-dev/"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
 
 SLOT="0"
