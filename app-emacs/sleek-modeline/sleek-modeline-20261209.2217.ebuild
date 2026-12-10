@@ -10,7 +10,7 @@ DIGEST_SOURCES="yes"
 
 inherit g-sorcery gs-elpa
 
-DESCRIPTION="Minimal and elegant modeline"
+DESCRIPTION="Highly configurable, segment-based mode-line"
 
 HOMEPAGE="https://github.com/abidanBrito/sleek-modeline"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
