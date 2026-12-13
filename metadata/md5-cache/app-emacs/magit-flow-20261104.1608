@@ -1,13 +1,13 @@
 BDEPEND=>=app-editors/emacs-26.3:*
 DEFINED_PHASES=compile configure info install postinst postrm prepare setup test unpack
-DEPEND=app-emacs/shell-maker app-emacs/acp
-DESCRIPTION=Native agentic integrations for Claude Code, Gemini CLI, etc
+DEPEND=app-emacs/magit app-emacs/transient
+DESCRIPTION=Gitflow commands through Magit
 EAPI=8
-HOMEPAGE=https://github.com/xenodium/agent-shell
+HOMEPAGE=https://github.com/wavefunk/magit-flow
 INHERIT=g-sorcery gs-elpa
 KEYWORDS=~amd64 ~x86
-RDEPEND=app-emacs/shell-maker app-emacs/acp >=app-editors/emacs-26.3:*
+RDEPEND=app-emacs/magit app-emacs/transient >=app-editors/emacs-26.3:*
 SLOT=0
-SRC_URI=https://melpa.org/packages/agent-shell-20261213.1232.tar
+SRC_URI=https://melpa.org/packages/magit-flow-20261104.1608.tar
 _eclasses_=g-sorcery	692c9ad583c66d03e7c0e8b3b106a435	elisp-common	0ea9a0d3bc26353e1642c73560a24fdf	elisp	a37bfc35b86403c770beebbd71661c30	gs-elpa	df4b672ca6bb8e009e294018c3bee8bf
-_md5_=e66feacd5a66cc01410b9f05fe7a4440
+_md5_=263bc560629723e59a10d356bd0d4928
