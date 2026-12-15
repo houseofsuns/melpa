@@ -18,7 +18,5 @@ SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 
-DEPEND="app-emacs/f
-	app-emacs/mmt"
-RDEPEND="app-emacs/f
-	app-emacs/mmt"
+DEPEND="app-emacs/f"
+RDEPEND="app-emacs/f"
